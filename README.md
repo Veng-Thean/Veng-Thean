@@ -16,6 +16,10 @@ Foundation year is where the fundamentals click together—turning ideas into st
 - **Linear Algebra:** Solving systems of linear equations and working with matrices.
 - **Visual Art:** visual messages through poster design.
 
+## Tools I used
+- Zotero: citation.
+- Chat GPT: Ai assistance.
+
 ## Contact
 
 Github: [Veng-Thean](https://github.com/Veng-Thean)
