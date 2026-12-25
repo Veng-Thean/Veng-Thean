@@ -15,3 +15,7 @@ Foundation year is where the fundamentals click together—turning ideas into st
 - **Digital Literacy & AI:** Writing clear structured prompts, refining outputs, and double-checking AI results.
 - **Linear Algebra:** Solving systems of linear equations and working with matrices.
 - **Visual Art:** visual messages through poster design.
+
+## Contact
+
+Github: [Veng-Thean](https://github.com/Veng-Thean)
